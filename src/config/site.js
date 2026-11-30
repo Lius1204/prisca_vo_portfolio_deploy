@@ -91,6 +91,21 @@ export const EVIDENCE_FILES = {
     ],
     file: '',
   },
+  D9: {
+    images: [
+      asset('/img-evidence/D-x/D9/group-photo-class.jpg'),
+      asset('/img-evidence/D-x/D9/group-photo-stage.jpg'),
+      asset('/img-evidence/D-x/D9/pitch-multivers-team.jpg'),
+      asset('/img-evidence/D-x/D9/pitch-multivers-product.jpg'),
+      asset('/img-evidence/D-x/D9/pitch-multivers-market.jpg'),
+      asset('/img-evidence/D-x/D9/pitch-x-spo.jpg'),
+      asset('/img-evidence/D-x/D9/chat-guest-collaboration.jpg'),
+      asset('/img-evidence/D-x/D9/chat-pitching-day-summary.jpg'),
+      asset('/img-evidence/D-x/D9/chat-replies.jpg'),
+      asset('/img-evidence/D-x/D9/myfpt-recognition-su22.jpg'),
+    ],
+    file: '',
+  },
 
   // E. Honours & Awards
   E1: {
